@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.agri.dashboard.AgriDashboardApplicationTests" time="2.155" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.agri.dashboard.AgriDashboardApplicationTests" time="1.406" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -12,8 +12,9 @@
     <property name="os.name" value="Linux"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
-    <property name="sun.java.command" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260404064031592_3.jar /home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire 2026-04-04T06-40-30_925-jvmRun1 surefire-20260404064031592_1tmp surefire_0-20260404064031592_2tmp"/>
+    <property name="sun.java.command" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260413175952499_3.jar /home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire 2026-04-13T17-59-52_358-jvmRun1 surefire-20260413175952499_1tmp surefire_0-20260413175952499_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/test-classes:/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/classes:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.5/spring-boot-starter-web-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.5/spring-boot-starter-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.5/spring-boot-starter-logging-3.2.5.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/home/priyan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/home/priyan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/priyan/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.5/spring-boot-starter-json-3.2.5.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.5/spring-boot-starter-tomcat-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.20/tomcat-embed-websocket-10.1.20.jar:/home/priyan/.m2/repository/org/springframework/spring-web/6.1.6/spring-web-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-beans/6.1.6/spring-beans-6.1.6.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-observation/1.12.5/micrometer-observation-1.12.5.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-commons/1.12.5/micrometer-commons-1.12.5.jar:/home/priyan/.m2/repository/org/springframework/spring-webmvc/6.1.6/spring-webmvc-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-aop/6.1.6/spring-aop-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-context/6.1.6/spring-context-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-expression/6.1.6/spring-expression-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.2.5/spring-boot-starter-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.2.5/spring-boot-starter-aop-3.2.5.jar:/home/priyan/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.2.5/spring-boot-starter-jdbc-3.2.5.jar:/home/priyan/.m2/repository/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar:/home/priyan/.m2/repository/org/springframework/spring-jdbc/6.1.6/spring-jdbc-6.1.6.jar:/home/priyan/.m2/repository/org/hibernate/orm/hibernate-core/6.4.4.Final/hibernate-core-6.4.4.Final.jar:/home/priyan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/priyan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/priyan/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/home/priyan/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/home/priyan/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/home/priyan/.m2/repository/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/home/priyan/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/home/priyan/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/priyan/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/priyan/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-jpa/3.2.5/spring-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-commons/3.2.5/spring-data-commons-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/spring-orm/6.1.6/spring-orm-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-tx/6.1.6/spring-tx-6.1.6.jar:/home/priyan/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/home/priyan/.m2/repository/org/springframework/spring-aspects/6.1.6/spring-aspects-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.2.5/spring-boot-starter-validation-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.20/tomcat-embed-el-10.1.20.jar:/home/priyan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/home/priyan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/home/priyan/.m2/repository/org/postgresql/postgresql/42.6.2/postgresql-42.6.2.jar:/home/priyan/.m2/repository/org/checkerframework/checker-qual/3.31.0/checker-qual-3.31.0.jar:/home/priyan/.m2/repository/org/flywaydb/flyway-core/9.22.3/flyway-core-9.22.3.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.15.4/jackson-dataformat-toml-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/home/priyan/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/priyan/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-devtools/3.2.5/spring-boot-devtools-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot/3.2.5/spring-boot-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.5/spring-boot-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.5/spring-boot-starter-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5/spring-boot-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.5/spring-boot-test-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/priyan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/home/priyan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/home/priyan/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/home/priyan/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/home/priyan/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/home/priyan/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/home/priyan/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/home/priyan/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/priyan/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/priyan/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/priyan/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar:/home/priyan/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/priyan/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/home/priyan/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/home/priyan/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/priyan/.m2/repository/org/springframework/spring-core/6.1.6/spring-core-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-jcl/6.1.6/spring-jcl-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-test/6.1.6/spring-test-6.1.6.jar:/home/priyan/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/home/priyan/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -26,11 +27,11 @@
     <property name="basedir" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend"/>
     <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="line.separator" value="&#10;"/>
-    <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
-    <property name="surefire.real.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260404064031592_3.jar"/>
+    <property name="surefire.real.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260413175952499_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.10+7-Ubuntu-124.04"/>
     <property name="user.name" value="priyan"/>
@@ -48,21 +49,21 @@
     <property name="user.dir" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="36644"/>
+    <property name="PID" value="8048"/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="UTF-8"/>
     <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
-    <property name="stderr.encoding" value="UTF-8"/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
     <property name="java.vendor" value="Ubuntu"/>
     <property name="java.vm.version" value="21.0.10+7-Ubuntu-124.04"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
   <testcase name="contextLoads" classname="com.agri.dashboard.AgriDashboardApplicationTests" time="0.009">
-    <system-out><![CDATA[2026-04-04T06:41:00.839Z  INFO 36644 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.agri.dashboard.AgriDashboardApplicationTests]: AgriDashboardApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-2026-04-04T06:41:00.873Z  INFO 36644 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.agri.dashboard.AgriDashboardApplication for test class com.agri.dashboard.AgriDashboardApplicationTests
-2026-04-04T06:41:00.891Z  INFO 36644 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+    <system-out><![CDATA[2026-04-13T18:00:18.212Z  INFO 8048 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.agri.dashboard.AgriDashboardApplicationTests]: AgriDashboardApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-13T18:00:18.217Z  INFO 8048 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.agri.dashboard.AgriDashboardApplication for test class com.agri.dashboard.AgriDashboardApplicationTests
+2026-04-13T18:00:18.221Z  INFO 8048 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -72,33 +73,33 @@
  =========|_|==============|___/=/_/_/_/
  :: Spring Boot ::                (v3.2.5)
 
-2026-04-04T06:41:01.051Z  INFO 36644 --- [           main] c.a.d.AgriDashboardApplicationTests      : Starting AgriDashboardApplicationTests using Java 21.0.10 with PID 36644 (started by priyan in /home/priyan/Devops/agri-dashboard/backend/agri-backend)
-2026-04-04T06:41:01.051Z DEBUG 36644 --- [           main] c.a.d.AgriDashboardApplicationTests      : Running with Spring Boot v3.2.5, Spring v6.1.6
-2026-04-04T06:41:01.052Z  INFO 36644 --- [           main] c.a.d.AgriDashboardApplicationTests      : No active profile set, falling back to 1 default profile: "default"
-2026-04-04T06:41:01.815Z  INFO 36644 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-04-04T06:41:01.852Z  INFO 36644 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 3 JPA repository interfaces.
-2026-04-04T06:41:02.133Z  INFO 36644 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-04-04T06:41:02.136Z  INFO 36644 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
-2026-04-04T06:41:02.143Z  INFO 36644 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-04-04T06:41:02.144Z  INFO 36644 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
-2026-04-04T06:41:02.151Z  INFO 36644 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn2: url=jdbc:h2:mem:testdb user=SA
-2026-04-04T06:41:02.152Z  INFO 36644 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
-2026-04-04T06:41:02.152Z  WARN 36644 --- [           main] org.hibernate.dialect.Dialect            : HHH000511: The 2.2.0 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 12.0.0. Check the community dialects project for available legacy versions.
-2026-04-04T06:41:02.153Z  WARN 36644 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
-2026-04-04T06:41:02.506Z  INFO 36644 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-04-04T06:41:02.507Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.240Z  INFO 8048 --- [           main] c.a.d.AgriDashboardApplicationTests      : Starting AgriDashboardApplicationTests using Java 21.0.10 with PID 8048 (started by priyan in /home/priyan/Devops/agri-dashboard/backend/agri-backend)
+2026-04-13T18:00:18.241Z DEBUG 8048 --- [           main] c.a.d.AgriDashboardApplicationTests      : Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-04-13T18:00:18.241Z  INFO 8048 --- [           main] c.a.d.AgriDashboardApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-04-13T18:00:18.438Z  INFO 8048 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-13T18:00:18.449Z  INFO 8048 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 3 JPA repository interfaces.
+2026-04-13T18:00:18.612Z  INFO 8048 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-13T18:00:18.618Z  INFO 8048 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-04-13T18:00:18.625Z  INFO 8048 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-13T18:00:18.630Z  INFO 8048 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-04-13T18:00:18.632Z  INFO 8048 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn37: url=jdbc:h2:mem:testdb user=SA
+2026-04-13T18:00:18.633Z  INFO 8048 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-04-13T18:00:18.634Z  WARN 8048 --- [           main] org.hibernate.dialect.Dialect            : HHH000511: The 2.2.0 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly. The minimum supported version is 12.0.0. Check the community dialects project for available legacy versions.
+2026-04-13T18:00:18.634Z  WARN 8048 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-13T18:00:18.801Z  INFO 8048 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-13T18:00:18.801Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     drop table if exists crop_yields cascade
 Hibernate: 
     drop table if exists crop_yields cascade
-2026-04-04T06:41:02.514Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.807Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     drop table if exists domestic_consumption cascade
 Hibernate: 
     drop table if exists domestic_consumption cascade
-2026-04-04T06:41:02.518Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.810Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     drop table if exists ethanol_targets cascade
 Hibernate: 
     drop table if exists ethanol_targets cascade
-2026-04-04T06:41:02.532Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.814Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     create table crop_yields (
         "year" integer not null check ("year">=2000),
         yield_amount float(53) not null,
@@ -116,7 +117,7 @@ Hibernate:
         region varchar(100) not null,
         primary key (id)
     )
-2026-04-04T06:41:02.536Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.821Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     create table domestic_consumption (
         consumption_amount float(53) not null,
         "year" integer not null check ("year">=2000),
@@ -134,7 +135,7 @@ Hibernate:
         region varchar(100) not null,
         primary key (id)
     )
-2026-04-04T06:41:02.540Z DEBUG 36644 --- [           main] org.hibernate.SQL                        : 
+2026-04-13T18:00:18.827Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
     create table ethanol_targets (
         achieved_blending_percentage float(53) not null,
         target_blending_percentage float(53) not null,
@@ -150,8 +151,8 @@ Hibernate:
         id bigserial not null,
         primary key (id)
     )
-2026-04-04T06:41:02.544Z  INFO 36644 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-04-04T06:41:02.976Z  INFO 36644 --- [           main] c.a.d.AgriDashboardApplicationTests      : Started AgriDashboardApplicationTests in 2.086 seconds (process running for 29.125)
+2026-04-13T18:00:18.837Z  INFO 8048 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-13T18:00:19.600Z  INFO 8048 --- [           main] c.a.d.AgriDashboardApplicationTests      : Started AgriDashboardApplicationTests in 1.379 seconds (process running for 21.957)
 ]]></system-out>
   </testcase>
 </testsuite>

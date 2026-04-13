@@ -1,0 +1,2246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.781" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/test-classes:/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/classes:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.5/spring-boot-starter-web-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.5/spring-boot-starter-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.5/spring-boot-starter-logging-3.2.5.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/home/priyan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/home/priyan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/priyan/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.5/spring-boot-starter-json-3.2.5.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.5/spring-boot-starter-tomcat-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.20/tomcat-embed-websocket-10.1.20.jar:/home/priyan/.m2/repository/org/springframework/spring-web/6.1.6/spring-web-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-beans/6.1.6/spring-beans-6.1.6.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-observation/1.12.5/micrometer-observation-1.12.5.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-commons/1.12.5/micrometer-commons-1.12.5.jar:/home/priyan/.m2/repository/org/springframework/spring-webmvc/6.1.6/spring-webmvc-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-aop/6.1.6/spring-aop-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-context/6.1.6/spring-context-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-expression/6.1.6/spring-expression-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.2.5/spring-boot-starter-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.2.5/spring-boot-starter-aop-3.2.5.jar:/home/priyan/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.2.5/spring-boot-starter-jdbc-3.2.5.jar:/home/priyan/.m2/repository/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar:/home/priyan/.m2/repository/org/springframework/spring-jdbc/6.1.6/spring-jdbc-6.1.6.jar:/home/priyan/.m2/repository/org/hibernate/orm/hibernate-core/6.4.4.Final/hibernate-core-6.4.4.Final.jar:/home/priyan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/priyan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/priyan/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/home/priyan/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/home/priyan/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/home/priyan/.m2/repository/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/home/priyan/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/home/priyan/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/priyan/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/priyan/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-jpa/3.2.5/spring-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-commons/3.2.5/spring-data-commons-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/spring-orm/6.1.6/spring-orm-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-tx/6.1.6/spring-tx-6.1.6.jar:/home/priyan/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/home/priyan/.m2/repository/org/springframework/spring-aspects/6.1.6/spring-aspects-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.2.5/spring-boot-starter-validation-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.20/tomcat-embed-el-10.1.20.jar:/home/priyan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/home/priyan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/home/priyan/.m2/repository/org/postgresql/postgresql/42.6.2/postgresql-42.6.2.jar:/home/priyan/.m2/repository/org/checkerframework/checker-qual/3.31.0/checker-qual-3.31.0.jar:/home/priyan/.m2/repository/org/flywaydb/flyway-core/9.22.3/flyway-core-9.22.3.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.15.4/jackson-dataformat-toml-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/home/priyan/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/priyan/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-devtools/3.2.5/spring-boot-devtools-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot/3.2.5/spring-boot-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.5/spring-boot-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.5/spring-boot-starter-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5/spring-boot-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.5/spring-boot-test-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/priyan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/home/priyan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/home/priyan/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/home/priyan/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/home/priyan/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/home/priyan/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/home/priyan/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/home/priyan/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/priyan/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/priyan/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/priyan/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar:/home/priyan/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/priyan/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/home/priyan/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/home/priyan/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/priyan/.m2/repository/org/springframework/spring-core/6.1.6/spring-core-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-jcl/6.1.6/spring-jcl-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-test/6.1.6/spring-test-6.1.6.jar:/home/priyan/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/home/priyan/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Etc/UTC"/>
+    <property name="org.jboss.logging.provider" value="slf4j"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260413175952499_3.jar /home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire 2026-04-13T17-59-52_358-jvmRun1 surefire-20260413175952499_1tmp surefire_0-20260413175952499_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/test-classes:/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/classes:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-web/3.2.5/spring-boot-starter-web-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter/3.2.5/spring-boot-starter-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-logging/3.2.5/spring-boot-starter-logging-3.2.5.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/home/priyan/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.21.1/log4j-to-slf4j-2.21.1.jar:/home/priyan/.m2/repository/org/apache/logging/log4j/log4j-api/2.21.1/log4j-api-2.21.1.jar:/home/priyan/.m2/repository/org/slf4j/jul-to-slf4j/2.0.13/jul-to-slf4j-2.0.13.jar:/home/priyan/.m2/repository/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar:/home/priyan/.m2/repository/org/yaml/snakeyaml/2.2/snakeyaml-2.2.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-json/3.2.5/spring-boot-starter-json-3.2.5.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.4/jackson-databind-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.4/jackson-annotations-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.15.4/jackson-datatype-jdk8-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.15.4/jackson-datatype-jsr310-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.15.4/jackson-module-parameter-names-2.15.4.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/3.2.5/spring-boot-starter-tomcat-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.20/tomcat-embed-websocket-10.1.20.jar:/home/priyan/.m2/repository/org/springframework/spring-web/6.1.6/spring-web-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-beans/6.1.6/spring-beans-6.1.6.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-observation/1.12.5/micrometer-observation-1.12.5.jar:/home/priyan/.m2/repository/io/micrometer/micrometer-commons/1.12.5/micrometer-commons-1.12.5.jar:/home/priyan/.m2/repository/org/springframework/spring-webmvc/6.1.6/spring-webmvc-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-aop/6.1.6/spring-aop-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-context/6.1.6/spring-context-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-expression/6.1.6/spring-expression-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/3.2.5/spring-boot-starter-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-aop/3.2.5/spring-boot-starter-aop-3.2.5.jar:/home/priyan/.m2/repository/org/aspectj/aspectjweaver/1.9.22/aspectjweaver-1.9.22.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/3.2.5/spring-boot-starter-jdbc-3.2.5.jar:/home/priyan/.m2/repository/com/zaxxer/HikariCP/5.0.1/HikariCP-5.0.1.jar:/home/priyan/.m2/repository/org/springframework/spring-jdbc/6.1.6/spring-jdbc-6.1.6.jar:/home/priyan/.m2/repository/org/hibernate/orm/hibernate-core/6.4.4.Final/hibernate-core-6.4.4.Final.jar:/home/priyan/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar:/home/priyan/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/priyan/.m2/repository/org/jboss/logging/jboss-logging/3.5.3.Final/jboss-logging-3.5.3.Final.jar:/home/priyan/.m2/repository/org/hibernate/common/hibernate-commons-annotations/6.0.6.Final/hibernate-commons-annotations-6.0.6.Final.jar:/home/priyan/.m2/repository/io/smallrye/jandex/3.1.2/jandex-3.1.2.jar:/home/priyan/.m2/repository/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.5/jaxb-runtime-4.0.5.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.5/jaxb-core-4.0.5.jar:/home/priyan/.m2/repository/org/eclipse/angus/angus-activation/2.0.2/angus-activation-2.0.2.jar:/home/priyan/.m2/repository/org/glassfish/jaxb/txw2/4.0.5/txw2-4.0.5.jar:/home/priyan/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/priyan/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/priyan/.m2/repository/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-jpa/3.2.5/spring-data-jpa-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/data/spring-data-commons/3.2.5/spring-data-commons-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/spring-orm/6.1.6/spring-orm-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-tx/6.1.6/spring-tx-6.1.6.jar:/home/priyan/.m2/repository/org/slf4j/slf4j-api/2.0.13/slf4j-api-2.0.13.jar:/home/priyan/.m2/repository/org/springframework/spring-aspects/6.1.6/spring-aspects-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-validation/3.2.5/spring-boot-starter-validation-3.2.5.jar:/home/priyan/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/10.1.20/tomcat-embed-el-10.1.20.jar:/home/priyan/.m2/repository/org/hibernate/validator/hibernate-validator/8.0.1.Final/hibernate-validator-8.0.1.Final.jar:/home/priyan/.m2/repository/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar:/home/priyan/.m2/repository/org/postgresql/postgresql/42.6.2/postgresql-42.6.2.jar:/home/priyan/.m2/repository/org/checkerframework/checker-qual/3.31.0/checker-qual-3.31.0.jar:/home/priyan/.m2/repository/org/flywaydb/flyway-core/9.22.3/flyway-core-9.22.3.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.15.4/jackson-dataformat-toml-2.15.4.jar:/home/priyan/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.4/jackson-core-2.15.4.jar:/home/priyan/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/priyan/.m2/repository/org/projectlombok/lombok/1.18.32/lombok-1.18.32.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-devtools/3.2.5/spring-boot-devtools-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot/3.2.5/spring-boot-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/3.2.5/spring-boot-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-starter-test/3.2.5/spring-boot-starter-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test/3.2.5/spring-boot-test-3.2.5.jar:/home/priyan/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/3.2.5/spring-boot-test-autoconfigure-3.2.5.jar:/home/priyan/.m2/repository/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar:/home/priyan/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.2/jakarta.xml.bind-api-4.0.2.jar:/home/priyan/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.3/jakarta.activation-api-2.1.3.jar:/home/priyan/.m2/repository/net/minidev/json-smart/2.5.1/json-smart-2.5.1.jar:/home/priyan/.m2/repository/net/minidev/accessors-smart/2.5.1/accessors-smart-2.5.1.jar:/home/priyan/.m2/repository/org/ow2/asm/asm/9.6/asm-9.6.jar:/home/priyan/.m2/repository/org/assertj/assertj-core/3.24.2/assertj-core-3.24.2.jar:/home/priyan/.m2/repository/org/awaitility/awaitility/4.2.1/awaitility-4.2.1.jar:/home/priyan/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter/5.10.2/junit-jupiter-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.2/junit-jupiter-api-5.10.2.jar:/home/priyan/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-commons/1.10.2/junit-platform-commons-1.10.2.jar:/home/priyan/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.2/junit-jupiter-params-5.10.2.jar:/home/priyan/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.2/junit-jupiter-engine-5.10.2.jar:/home/priyan/.m2/repository/org/junit/platform/junit-platform-engine/1.10.2/junit-platform-engine-1.10.2.jar:/home/priyan/.m2/repository/org/mockito/mockito-core/5.7.0/mockito-core-5.7.0.jar:/home/priyan/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.jar:/home/priyan/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/priyan/.m2/repository/org/mockito/mockito-junit-jupiter/5.7.0/mockito-junit-jupiter-5.7.0.jar:/home/priyan/.m2/repository/org/skyscreamer/jsonassert/1.5.1/jsonassert-1.5.1.jar:/home/priyan/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/priyan/.m2/repository/org/springframework/spring-core/6.1.6/spring-core-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-jcl/6.1.6/spring-jcl-6.1.6.jar:/home/priyan/.m2/repository/org/springframework/spring-test/6.1.6/spring-test-6.1.6.jar:/home/priyan/.m2/repository/org/xmlunit/xmlunit-core/2.9.1/xmlunit-core-2.9.1.jar:/home/priyan/.m2/repository/com/h2database/h2/2.2.224/h2-2.2.224.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/priyan"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="FILE_LOG_CHARSET" value="UTF-8"/>
+    <property name="java.awt.headless" value="true"/>
+    <property name="surefire.real.class.path" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend/target/surefire/surefirebooter-20260413175952499_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+7-Ubuntu-124.04"/>
+    <property name="user.name" value="priyan"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="6.6.87.2-microsoft-standard-WSL2"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/priyan/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="com.zaxxer.hikari.pool_number" value="1"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="/home/priyan/Devops/agri-dashboard/backend/agri-backend"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="PID" value="8048"/>
+    <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="21.0.10+7-Ubuntu-124.04"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="blendingPercentageFields" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.103">
+    <system-out><![CDATA[2026-04-13T18:00:10.254Z  INFO 8048 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets]: EthanolTargets does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-04-13T18:00:10.271Z  INFO 8048 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.agri.dashboard.AgriDashboardApplication for test class com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets
+2026-04-13T18:00:10.306Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.309Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.311Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.313Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.316Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.319Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.321Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.322Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.328Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.331Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.332Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.333Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.337Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.340Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.345Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.349Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.352Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.355Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.362Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.371Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.377Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.382Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=2023 toYear=2023
+2026-04-13T18:00:10.383Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching ethanol targets from 2023 to 2023
+2026-04-13T18:00:10.389Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+]]></system-out>
+  </testcase>
+  <testcase name="responseFieldsPresent" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.08">
+    <system-out><![CDATA[2026-04-13T18:00:10.410Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.413Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.414Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.415Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.419Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.422Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.424Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.425Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.428Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.431Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.433Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.435Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.437Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.440Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.444Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.448Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.451Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.454Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.459Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.465Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.468Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.471Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=null toYear=null
+2026-04-13T18:00:10.472Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching all ethanol target records
+2026-04-13T18:00:10.475Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+]]></system-out>
+  </testcase>
+  <testcase name="yearRange" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.071">
+    <system-out><![CDATA[2026-04-13T18:00:10.492Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.496Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.497Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.498Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.502Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.505Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.506Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.507Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.510Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.514Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.515Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.516Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.518Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.520Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.523Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.527Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.530Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.533Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.536Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.538Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.542Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.546Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=2021 toYear=2022
+2026-04-13T18:00:10.547Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching ethanol targets from 2021 to 2022
+2026-04-13T18:00:10.549Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+]]></system-out>
+  </testcase>
+  <testcase name="allTargets" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.076">
+    <system-out><![CDATA[2026-04-13T18:00:10.570Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.573Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.574Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.575Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.578Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.581Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.582Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.583Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.585Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.589Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.590Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.590Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.592Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.596Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.601Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.604Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.608Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.613Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.618Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.621Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.624Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.630Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=null toYear=null
+2026-04-13T18:00:10.630Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching all ethanol target records
+2026-04-13T18:00:10.633Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+]]></system-out>
+  </testcase>
+  <testcase name="outOfRangeReturnsEmpty" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.098">
+    <system-out><![CDATA[2026-04-13T18:00:10.648Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.651Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.651Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.652Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.655Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.658Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.659Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.659Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.662Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.665Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.666Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.667Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.669Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.673Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.675Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.679Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.682Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.684Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.687Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.689Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.692Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.705Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=2030 toYear=2035
+2026-04-13T18:00:10.706Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching ethanol targets from 2030 to 2035
+2026-04-13T18:00:10.710Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+]]></system-out>
+  </testcase>
+  <testcase name="onlyFromYearFallsBack" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.192">
+    <system-out><![CDATA[2026-04-13T18:00:10.779Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.783Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.794Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.795Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.808Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.823Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.824Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.825Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.839Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.845Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.846Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.848Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.865Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.877Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.882Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.888Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.893Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.897Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.903Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.909Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.920Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:10.929Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=2021 toYear=null
+2026-04-13T18:00:10.930Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching all ethanol target records
+2026-04-13T18:00:10.932Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+]]></system-out>
+  </testcase>
+  <testcase name="yearRangeOrdered" classname="com.agri.dashboard.controller.AgriControllerIntegrationTest$EthanolTargets" time="0.079">
+    <system-out><![CDATA[2026-04-13T18:00:10.959Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+Hibernate: 
+    select
+        cy1_0.id,
+        cy1_0.crop_name,
+        cy1_0.region,
+        cy1_0."year",
+        cy1_0.yield_amount 
+    from
+        crop_yields cy1_0
+2026-04-13T18:00:10.963Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.964Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.965Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        crop_yields 
+    where
+        id=?
+2026-04-13T18:00:10.970Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+Hibernate: 
+    select
+        dc1_0.id,
+        dc1_0.consumption_amount,
+        dc1_0.crop_name,
+        dc1_0.region,
+        dc1_0."year" 
+    from
+        domestic_consumption dc1_0
+2026-04-13T18:00:10.973Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.975Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.976Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        domestic_consumption 
+    where
+        id=?
+2026-04-13T18:00:10.979Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0
+2026-04-13T18:00:10.981Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.982Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.983Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+Hibernate: 
+    delete 
+    from
+        ethanol_targets 
+    where
+        id=?
+2026-04-13T18:00:10.985Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.989Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.991Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        crop_yields
+        (crop_name, region, "year", yield_amount) 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.994Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:10.997Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:11.001Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        domestic_consumption
+        (consumption_amount, crop_name, region, "year") 
+    values
+        (?, ?, ?, ?)
+2026-04-13T18:00:11.003Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:11.006Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:11.009Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+Hibernate: 
+    insert 
+    into
+        ethanol_targets
+        (achieved_blending_percentage, target_blending_percentage, "year") 
+    values
+        (?, ?, ?)
+2026-04-13T18:00:11.012Z  INFO 8048 --- [           main] c.a.dashboard.controller.AgriController  : GET /api/ethanol-targets | fromYear=2021 toYear=2023
+2026-04-13T18:00:11.014Z DEBUG 8048 --- [           main] c.a.d.service.EthanolTargetService       : Fetching ethanol targets from 2021 to 2023
+2026-04-13T18:00:11.018Z DEBUG 8048 --- [           main] org.hibernate.SQL                        : 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+Hibernate: 
+    select
+        et1_0.id,
+        et1_0.achieved_blending_percentage,
+        et1_0.target_blending_percentage,
+        et1_0."year" 
+    from
+        ethanol_targets et1_0 
+    where
+        et1_0."year" between ? and ? 
+    order by
+        et1_0."year"
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,2 +1,9 @@
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/service/CropYieldServiceTest.java
 /home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/controller/AgriControllerIntegrationTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/service/EthanolTargetServiceTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/repository/CropYieldRepositoryTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/service/DomesticConsumptionServiceTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/repository/EthanolTargetRepositoryTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/repository/DomesticConsumptionRepositoryTest.java
+/home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/controller/AgriControllerWebMvcTest.java
 /home/priyan/Devops/agri-dashboard/backend/agri-backend/src/test/java/com/agri/dashboard/AgriDashboardApplicationTests.java
